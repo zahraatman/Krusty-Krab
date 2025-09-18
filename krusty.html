@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krusty Krab - Accueil</title>
+
+  <style>
+    body {
+      font-family: 'Comic Sans MS', sans-serif;
+      background-color: #f0f8ff;
+      color: #333;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    h1 {
+      color: #e63946;
+      animation: bounce 1s ease infinite alternate;
+    }
+
+    @keyframes bounce {
+      from {
+        transform: translateY(0);
+      }
+      to {
+        transform: translateY(-10px);
+      }
+    }
+
+    p {
+      font-size: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #ffb703;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #fb8500;
+      color: white;
+    }
+
+    a {
+      display: block;
+      margin-top: 30px;
+      text-decoration: none;
+      color: #0077b6;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Bienvenue au Krusty Krab !</h1>
+  <p>Ouvert 25h/24, 8 jours par semaine.</p>
+
+  <button id="secretBtn">Découvrir le secret</button>
+
+  <a href="menu.html">Voir le menu →</a>
+
+  <script>
+    const messages = [
+      "Le secret est dans la sauce...",
+      "M. Krabs cache quelque chose !",
+      "Plankton n'abandonnera jamais.",
+      "SpongeBob est un chef né."
+    ];
+
+    const button = document.getElementById("secretBtn");
+
+    button.addEventListener("click", () => {
+      const random = messages[Math.floor(Math.random() * messages.length)];
+      alert(random);
+    });
+  </script>
+</body>
+</html>
